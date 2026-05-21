@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background2">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#99000000" />
+
+    <ImageView
+        android:id="@+id/auth_logo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="80dp"
+        android:src="@drawable/acledalogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:id="@+id/tv_auth_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Enter PIN"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/auth_logo" />
+
+    <LinearLayout
+        android:id="@+id/pin_dots_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_auth_title">
+
+        <View android:id="@+id/dot1" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+        <View android:id="@+id/dot2" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+        <View android:id="@+id/dot3" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+        <View android:id="@+id/dot4" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+        <View android:id="@+id/dot5" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+        <View android:id="@+id/dot6" android:layout_width="14dp" android:layout_height="14dp" android:layout_margin="10dp" android:background="@drawable/eye_background" android:backgroundTint="@color/white" android:alpha="0.3"/>
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/keypad_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="60dp"
+        android:columnCount="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView style="@style/NumPadButton" android:text="1" android:id="@+id/btn1" />
+        <TextView style="@style/NumPadButton" android:text="2" android:id="@+id/btn2" />
+        <TextView style="@style/NumPadButton" android:text="3" android:id="@+id/btn3" />
+        <TextView style="@style/NumPadButton" android:text="4" android:id="@+id/btn4" />
+        <TextView style="@style/NumPadButton" android:text="5" android:id="@+id/btn5" />
+        <TextView style="@style/NumPadButton" android:text="6" android:id="@+id/btn6" />
+        <TextView style="@style/NumPadButton" android:text="7" android:id="@+id/btn7" />
+        <TextView style="@style/NumPadButton" android:text="8" android:id="@+id/btn8" />
+        <TextView style="@style/NumPadButton" android:text="9" android:id="@+id/btn9" />
+        <TextView style="@style/NumPadButton" android:text="C" android:id="@+id/btn_clear" android:textSize="22sp"/>
+        <TextView style="@style/NumPadButton" android:text="0" android:id="@+id/btn0" />
+        <ImageView
+            android:id="@+id/btn_delete"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="12dp"
+            android:padding="22dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:background="@drawable/eye_background"
+            android:backgroundTint="#26FFFFFF"
+            app:tint="@color/white"
+            tools:ignore="ContentDescription" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

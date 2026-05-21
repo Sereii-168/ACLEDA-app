@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Main white ring with a gap at the top -->
+    <item>
+        <rotate
+            android:fromDegrees="115"
+            android:toDegrees="115">
+            <shape
+                android:innerRadiusRatio="2.8"
+                android:shape="ring"
+                android:thickness="3dp"
+                android:useLevel="false">
+                <solid android:color="@color/white" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Gold segment in the gap -->
+    <item>
+        <rotate
+            android:fromDegrees="265"
+            android:toDegrees="265">
+            <shape
+                android:innerRadiusRatio="2.8"
+                android:shape="ring"
+                android:thickness="4dp"
+                android:useLevel="true">
+                <solid android:color="@color/gold" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>
